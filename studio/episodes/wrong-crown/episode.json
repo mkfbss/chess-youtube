@@ -1,0 +1,44 @@
+{
+  "id": "wrong-crown",
+  "title": "The Wrong Crown",
+  "series": "Find the Motive",
+  "format": "short",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 1440,
+  "sampleRate": 48000,
+  "seed": 1858,
+  "template": "puzzle",
+  "context": "Constructed exercise",
+  "chapters": [
+    [
+      0,
+      "The offer"
+    ],
+    [
+      300,
+      "Choose"
+    ],
+    [
+      540,
+      "The trap"
+    ],
+    [
+      900,
+      "One square"
+    ],
+    [
+      1260,
+      "Mate"
+    ]
+  ],
+  "qc": {
+    "lufs": [
+      -16,
+      -14
+    ],
+    "peak": -1,
+    "tolerance": 1
+  }
+}

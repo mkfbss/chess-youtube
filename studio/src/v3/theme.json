@@ -1,0 +1,7 @@
+{
+ "obsidian":"#08090D","charcoal":"#17191F","red":"#C82032","darkRed":"#710F1C","ivory":"#F4EBDD","gold":"#C8A263","silver":"#9DA8B7",
+ "fonts":{"title":"cinzel","display":"barlowcondensed","caption":"lato"},
+ "caption":{"size":58,"width":710,"top":1418,"line":68},
+ "safe":[90,160,180,350],"board":{"center":[540,960],"size":864,"dark":"#503633","light":"#caa87e","outline":4},
+ "logo":[90,164,70],"shadow":"0 4px 12px #08090dba","spacing":16,"ease":"smoothstep","motif":[50,57,63]
+}

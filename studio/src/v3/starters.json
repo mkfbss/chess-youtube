@@ -1,0 +1,16 @@
+{
+ "beats":{
+ "A":["Hook","Temptation","Decide","Failure","Rewind","Solution","Lesson"],
+ "B":["Decisive moment","Cited context","Conflict","Pressure","Choice","Calculate","Game continuation","Verified outcome"],
+ "C":["Opportunity","Natural mistake","Danger","Punishment","Defence","Takeaway"],
+ "D":["Confidence","Oversight","Consequences","Engine alternatives","Missed idea","Exercise"],
+ "E":["Misconception","Demonstration","Explanation","Guided exercise","Independent test","Solution","Rule"]},
+ "series":{
+ "last":["The Last Move","A","Find the mate","rook:3"],
+ "trap":["The Trap","C","Avoid the trap","queen:1"],
+ "motive":["Find the Motive","A","Which piece?","rook:1"],
+ "autopsy":["The Autopsy","D","Why a draw?","queen:1"],
+ "archives":["The Archives","B","Trace the game","rook:2"],
+ "mind":["The Mind Game","A","Count the exits","rook:1"],
+ "academy":["The Academy","E","Stalemate","queen:1"]
+ }}

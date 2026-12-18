@@ -7,7 +7,16 @@
     "studio": "remotion studio index.jsx",
     "render": "node check.cjs && remotion render index.jsx Betrayal out/pilot.mp4 --concurrency=3 --crf=16",
     "audio": "python mix.py",
-    "blender": "blender -b --python-exit-code 1 -P set.py"
+    "blender": "blender -b --python-exit-code 1 -P set.py",
+    "preflight": "python src/v3/preflight.py",
+    "validate": "python src/v3/validate.py",
+    "studio:v3": "remotion studio src/v3/index.jsx",
+    "episode:new": "python src/v3/new.py",
+    "voice:audition": "bash src/v3/voice.sh audition",
+    "episode:preview": "bash src/v3/build.sh preview",
+    "episode:render": "bash src/v3/build.sh render",
+    "episode:qc": "python src/v3/qc.py",
+    "episode:package": "python src/v3/package.py"
   },
   "keywords": [],
   "author": "",

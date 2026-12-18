@@ -1,0 +1,386 @@
+{
+  "chessjs": {
+    "start": {
+      "fen": "8/k1P5/2K5/8/8/8/8/8 w - - 0 1",
+      "pieces": {
+        "a7": "k",
+        "c7": "P",
+        "c6": "K"
+      },
+      "attacks": {
+        "a7": [
+          "a6",
+          "b6",
+          "b7",
+          "a8",
+          "b8"
+        ],
+        "c7": [
+          "b8",
+          "d8"
+        ],
+        "c6": [
+          "b5",
+          "c5",
+          "d5",
+          "b6",
+          "d6",
+          "b7",
+          "c7",
+          "d7"
+        ]
+      },
+      "check": false,
+      "turn": "w",
+      "legal": [
+        "c6b5",
+        "c6c5",
+        "c6d5",
+        "c6d6",
+        "c6d7",
+        "c7c8b",
+        "c7c8n",
+        "c7c8q",
+        "c7c8r"
+      ],
+      "result": "live"
+    },
+    "queen:1": {
+      "fen": "2Q5/k7/2K5/8/8/8/8/8 b - - 0 1",
+      "pieces": {
+        "c8": "Q",
+        "a7": "k",
+        "c6": "K"
+      },
+      "attacks": {
+        "c8": [
+          "h3",
+          "g4",
+          "f5",
+          "a6",
+          "c6",
+          "e6",
+          "b7",
+          "c7",
+          "d7",
+          "a8",
+          "b8",
+          "d8",
+          "e8",
+          "f8",
+          "g8",
+          "h8"
+        ],
+        "a7": [
+          "a6",
+          "b6",
+          "b7",
+          "a8",
+          "b8"
+        ],
+        "c6": [
+          "b5",
+          "c5",
+          "d5",
+          "b6",
+          "d6",
+          "b7",
+          "c7",
+          "d7"
+        ]
+      },
+      "check": false,
+      "turn": "b",
+      "legal": [],
+      "result": "stalemate",
+      "san": "c8=Q",
+      "uci": "c7c8q"
+    },
+    "rook:1": {
+      "fen": "2R5/k7/2K5/8/8/8/8/8 b - - 0 1",
+      "pieces": {
+        "c8": "R",
+        "a7": "k",
+        "c6": "K"
+      },
+      "attacks": {
+        "c8": [
+          "c6",
+          "c7",
+          "a8",
+          "b8",
+          "d8",
+          "e8",
+          "f8",
+          "g8",
+          "h8"
+        ],
+        "a7": [
+          "a6",
+          "b6",
+          "b7",
+          "a8",
+          "b8"
+        ],
+        "c6": [
+          "b5",
+          "c5",
+          "d5",
+          "b6",
+          "d6",
+          "b7",
+          "c7",
+          "d7"
+        ]
+      },
+      "check": false,
+      "turn": "b",
+      "legal": [
+        "a7a6"
+      ],
+      "result": "live",
+      "san": "c8=R",
+      "uci": "c7c8r"
+    },
+    "rook:2": {
+      "fen": "2R5/8/k1K5/8/8/8/8/8 w - - 1 2",
+      "pieces": {
+        "c8": "R",
+        "a6": "k",
+        "c6": "K"
+      },
+      "attacks": {
+        "c8": [
+          "c6",
+          "c7",
+          "a8",
+          "b8",
+          "d8",
+          "e8",
+          "f8",
+          "g8",
+          "h8"
+        ],
+        "a6": [
+          "a5",
+          "b5",
+          "b6",
+          "a7",
+          "b7"
+        ],
+        "c6": [
+          "b5",
+          "c5",
+          "d5",
+          "b6",
+          "d6",
+          "b7",
+          "c7",
+          "d7"
+        ]
+      },
+      "check": false,
+      "turn": "w",
+      "legal": [
+        "c6c5",
+        "c6c7",
+        "c6d5",
+        "c6d6",
+        "c6d7",
+        "c8a8",
+        "c8b8",
+        "c8c7",
+        "c8d8",
+        "c8e8",
+        "c8f8",
+        "c8g8",
+        "c8h8"
+      ],
+      "result": "live",
+      "san": "Ka6",
+      "uci": "a7a6"
+    },
+    "rook:3": {
+      "fen": "R7/8/k1K5/8/8/8/8/8 b - - 2 2",
+      "pieces": {
+        "a8": "R",
+        "a6": "k",
+        "c6": "K"
+      },
+      "attacks": {
+        "a8": [
+          "a6",
+          "a7",
+          "b8",
+          "c8",
+          "d8",
+          "e8",
+          "f8",
+          "g8",
+          "h8"
+        ],
+        "a6": [
+          "a5",
+          "b5",
+          "b6",
+          "a7",
+          "b7"
+        ],
+        "c6": [
+          "b5",
+          "c5",
+          "d5",
+          "b6",
+          "d6",
+          "b7",
+          "c7",
+          "d7"
+        ]
+      },
+      "check": true,
+      "turn": "b",
+      "legal": [],
+      "result": "mate",
+      "san": "Ra8#",
+      "uci": "c8a8"
+    },
+    "bishop:1": {
+      "fen": "2B5/k7/2K5/8/8/8/8/8 b - - 0 1",
+      "pieces": {
+        "c8": "B",
+        "a7": "k",
+        "c6": "K"
+      },
+      "attacks": {
+        "c8": [
+          "h3",
+          "g4",
+          "f5",
+          "a6",
+          "e6",
+          "b7",
+          "d7"
+        ],
+        "a7": [
+          "a6",
+          "b6",
+          "b7",
+          "a8",
+          "b8"
+        ],
+        "c6": [
+          "b5",
+          "c5",
+          "d5",
+          "b6",
+          "d6",
+          "b7",
+          "c7",
+          "d7"
+        ]
+      },
+      "check": false,
+      "turn": "b",
+      "legal": [
+        "a7a8",
+        "a7b8"
+      ],
+      "result": "material",
+      "san": "c8=B",
+      "uci": "c7c8b"
+    },
+    "knight:1": {
+      "fen": "2N5/k7/2K5/8/8/8/8/8 b - - 0 1",
+      "pieces": {
+        "c8": "N",
+        "a7": "k",
+        "c6": "K"
+      },
+      "attacks": {
+        "c8": [
+          "b6",
+          "d6",
+          "a7",
+          "e7"
+        ],
+        "a7": [
+          "a6",
+          "b6",
+          "b7",
+          "a8",
+          "b8"
+        ],
+        "c6": [
+          "b5",
+          "c5",
+          "d5",
+          "b6",
+          "d6",
+          "b7",
+          "c7",
+          "d7"
+        ]
+      },
+      "check": true,
+      "turn": "b",
+      "legal": [
+        "a7a6",
+        "a7a8",
+        "a7b8"
+      ],
+      "result": "material",
+      "san": "c8=N+",
+      "uci": "c7c8n"
+    }
+  },
+  "pythonChess": "2.0.0",
+  "stockfish": [
+    "Stockfish 19 Lite WASM by the Stockfish developers (see AUTHORS file)",
+    "id name Stockfish 19 Lite WASM",
+    "id author the Stockfish developers (see AUTHORS file)",
+    "",
+    "option name Threads type spin default 1 min 1 max 1",
+    "option name Hash type spin default 16 min 1 max 33554432",
+    "option name Clear Hash type button",
+    "option name Ponder type check default false",
+    "option name MultiPV type spin default 1 min 1 max 256",
+    "option name Skill Level type spin default 20 min 0 max 20",
+    "option name Move Overhead type spin default 10 min 0 max 5000",
+    "option name nodestime type spin default 0 min 0 max 10000",
+    "option name UCI_Chess960 type check default false",
+    "option name UCI_LimitStrength type check default false",
+    "option name UCI_Elo type spin default 1320 min 1320 max 3190",
+    "option name UCI_ShowWDL type check default false",
+    "option name EvalFile type string default nn-61e7af4bb97d.nnue",
+    "uciok",
+    "info string Network replica 1: Local memory. Shared memory not supported by the OS. Local allocation fallback.",
+    "info depth 1 seldepth 2 multipv 1 score cp 864 nodes 10 nps 1000 hashfull 0 time 10 pv c7c8q",
+    "info depth 2 seldepth 5 multipv 1 score cp 724 nodes 35 nps 3181 hashfull 0 time 11 pv c6d7 a7b7 c7c8q b7b6",
+    "info depth 3 seldepth 5 multipv 1 score mate 2 nodes 78 nps 7090 hashfull 0 time 11 pv c7c8r a7a6 c8a8",
+    "info depth 4 seldepth 4 multipv 1 score mate 2 nodes 94 nps 8545 hashfull 0 time 11 pv c7c8r a7a6 c8a8",
+    "info depth 5 seldepth 4 multipv 1 score mate 2 nodes 110 nps 10000 hashfull 0 time 11 pv c7c8r a7a6 c8a8",
+    "info depth 6 seldepth 4 multipv 1 score mate 2 nodes 126 nps 11454 hashfull 0 time 11 pv c7c8r a7a6 c8a8",
+    "info depth 7 seldepth 4 multipv 1 score mate 2 nodes 143 nps 13000 hashfull 0 time 11 pv c7c8r a7a6 c8a8",
+    "info depth 8 seldepth 4 multipv 1 score mate 2 nodes 160 nps 14545 hashfull 0 time 11 pv c7c8r a7a6 c8a8",
+    "info depth 9 seldepth 4 multipv 1 score mate 2 nodes 175 nps 15909 hashfull 0 time 11 pv c7c8r a7a6 c8a8",
+    "info depth 10 seldepth 4 multipv 1 score mate 2 nodes 193 nps 16083 hashfull 0 time 12 pv c7c8r a7a6 c8a8",
+    "info depth 11 seldepth 4 multipv 1 score mate 2 nodes 210 nps 17500 hashfull 0 time 12 pv c7c8r a7a6 c8a8",
+    "info depth 12 seldepth 4 multipv 1 score mate 2 nodes 228 nps 19000 hashfull 0 time 12 pv c7c8r a7a6 c8a8",
+    "info depth 13 seldepth 4 multipv 1 score mate 2 nodes 246 nps 20500 hashfull 0 time 12 pv c7c8r a7a6 c8a8",
+    "info depth 14 seldepth 4 multipv 1 score mate 2 nodes 263 nps 21916 hashfull 0 time 12 pv c7c8r a7a6 c8a8",
+    "info depth 15 seldepth 4 multipv 1 score mate 2 nodes 279 nps 23250 hashfull 0 time 12 pv c7c8r a7a6 c8a8",
+    "info depth 16 seldepth 4 multipv 1 score mate 2 nodes 296 nps 24666 hashfull 0 time 12 pv c7c8r a7a6 c8a8",
+    "bestmove c7c8r ponder a7a6"
+  ],
+  "whiteWDL": {
+    "c6b5": 0,
+    "c6c5": 0,
+    "c6d5": 0,
+    "c6d6": 2,
+    "c6d7": 2,
+    "c7c8b": 0,
+    "c7c8n": 0,
+    "c7c8q": 0,
+    "c7c8r": 2
+  }
+}

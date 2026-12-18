@@ -1,0 +1,134 @@
+[
+  [
+    0,
+    "macro",
+    "start",
+    "100mm • crown falls toward ivory, warm to crimson"
+  ],
+  [
+    60,
+    "suspend",
+    "start",
+    "Hold above pawn, red reflection"
+  ],
+  [
+    150,
+    "reverse",
+    "start",
+    "Crown withdraws"
+  ],
+  [
+    180,
+    "pawn",
+    "start",
+    "50mm • follow the pawn sightline to c8"
+  ],
+  [
+    225,
+    "king",
+    "start",
+    "72mm • pull focus to a7"
+  ],
+  [
+    268,
+    "rise",
+    "start",
+    "35mm • crane up toward overhead"
+  ],
+  [
+    300,
+    "choice",
+    "start",
+    "Ortho • choose a piece"
+  ],
+  [
+    420,
+    "count",
+    "start",
+    "Steady four second decision"
+  ],
+  [
+    540,
+    "promoteQ",
+    "queen:1",
+    "Ortho • pawn to queen"
+  ],
+  [
+    581,
+    "queen",
+    "queen:1",
+    "65mm • gold arrival"
+  ],
+  [
+    630,
+    "lights",
+    "queen:1",
+    "Ortho • five lights close"
+  ],
+  [
+    780,
+    "draw",
+    "queen:1",
+    "Hold, no music"
+  ],
+  [
+    900,
+    "rewind",
+    "start",
+    "Reverse promotion"
+  ],
+  [
+    990,
+    "hero",
+    "rook:1",
+    "52mm • low rook portrait"
+  ],
+  [
+    1020,
+    "promoteR",
+    "rook:1",
+    "Ortho • promote"
+  ],
+  [
+    1050,
+    "escape",
+    "rook:1",
+    "One living light"
+  ],
+  [
+    1140,
+    "step",
+    "rook:2",
+    "King takes a6"
+  ],
+  [
+    1170,
+    "track",
+    "rook:2",
+    "40mm • track along eighth rank"
+  ],
+  [
+    1230,
+    "finish",
+    "rook:3",
+    "Land on a8"
+  ],
+  [
+    1260,
+    "mate",
+    "rook:3",
+    "Ortho • show cage"
+  ],
+  [
+    1320,
+    "compare",
+    "queen:1",
+    "Paired identical crops, compare a6"
+  ],
+  [
+    1410,
+    "loop",
+    "start",
+    "Return to exact first macro"
+  ]
+]

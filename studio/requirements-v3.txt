@@ -1,0 +1,9 @@
+numpy==2.3.5
+scipy==1.17.0
+Pillow==13.0.0
+moderngl==5.13.0
+glcontext==3.3.0
+jsonschema==4.26.0
+chess==2.0.0
+sherpa-onnx==2.0.4
+sherpa-onnx-core==2.0.4

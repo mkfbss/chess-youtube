@@ -1,0 +1,5 @@
+{
+  "position": "User-supplied constructed study, no historical attribution",
+  "rules": "https://handbook.fide.com/chapter/E012023",
+  "syzygy": "https://github.com/niklasf/python-chess/tree/master/data/syzygy/regular"
+}

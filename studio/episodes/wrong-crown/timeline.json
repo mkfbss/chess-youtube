@@ -1,0 +1,974 @@
+{
+  "episode": {
+    "id": "wrong-crown",
+    "title": "The Wrong Crown",
+    "series": "Find the Motive",
+    "format": "short",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "frames": 1440,
+    "sampleRate": 48000,
+    "seed": 1858,
+    "template": "puzzle",
+    "context": "Constructed exercise",
+    "chapters": [
+      [
+        0,
+        "The offer"
+      ],
+      [
+        300,
+        "Choose"
+      ],
+      [
+        540,
+        "The trap"
+      ],
+      [
+        900,
+        "One square"
+      ],
+      [
+        1260,
+        "Mate"
+      ]
+    ],
+    "qc": {
+      "lufs": [
+        -16,
+        -14
+      ],
+      "peak": -1,
+      "tolerance": 1
+    }
+  },
+  "shots": [
+    [
+      0,
+      "macro",
+      "start",
+      "100mm • crown falls toward ivory, warm to crimson"
+    ],
+    [
+      60,
+      "suspend",
+      "start",
+      "Hold above pawn, red reflection"
+    ],
+    [
+      150,
+      "reverse",
+      "start",
+      "Crown withdraws"
+    ],
+    [
+      180,
+      "pawn",
+      "start",
+      "50mm • follow the pawn sightline to c8"
+    ],
+    [
+      225,
+      "king",
+      "start",
+      "72mm • pull focus to a7"
+    ],
+    [
+      268,
+      "rise",
+      "start",
+      "35mm • crane up toward overhead"
+    ],
+    [
+      300,
+      "choice",
+      "start",
+      "Ortho • choose a piece"
+    ],
+    [
+      420,
+      "count",
+      "start",
+      "Steady four second decision"
+    ],
+    [
+      540,
+      "promoteQ",
+      "queen:1",
+      "Ortho • pawn to queen"
+    ],
+    [
+      581,
+      "queen",
+      "queen:1",
+      "65mm • gold arrival"
+    ],
+    [
+      630,
+      "lights",
+      "queen:1",
+      "Ortho • five lights close"
+    ],
+    [
+      780,
+      "draw",
+      "queen:1",
+      "Hold, no music"
+    ],
+    [
+      900,
+      "rewind",
+      "start",
+      "Reverse promotion"
+    ],
+    [
+      990,
+      "hero",
+      "rook:1",
+      "52mm • low rook portrait"
+    ],
+    [
+      1020,
+      "promoteR",
+      "rook:1",
+      "Ortho • promote"
+    ],
+    [
+      1050,
+      "escape",
+      "rook:1",
+      "One living light"
+    ],
+    [
+      1140,
+      "step",
+      "rook:2",
+      "King takes a6"
+    ],
+    [
+      1170,
+      "track",
+      "rook:2",
+      "40mm • track along eighth rank"
+    ],
+    [
+      1230,
+      "finish",
+      "rook:3",
+      "Land on a8"
+    ],
+    [
+      1260,
+      "mate",
+      "rook:3",
+      "Ortho • show cage"
+    ],
+    [
+      1320,
+      "compare",
+      "queen:1",
+      "Paired identical crops, compare a6"
+    ],
+    [
+      1410,
+      "loop",
+      "start",
+      "Return to exact first macro"
+    ]
+  ],
+  "music": {
+    "motif": [
+      50,
+      57,
+      63
+    ],
+    "events": {
+      "shimmer": [
+        3,
+        555
+      ],
+      "impact": [
+        74,
+        1260
+      ],
+      "tick": [
+        420,
+        450,
+        480,
+        510
+      ],
+      "pawn": [
+        556,
+        1032
+      ],
+      "queen": [
+        573
+      ],
+      "close": [
+        659,
+        681,
+        704,
+        726,
+        761
+      ],
+      "reverse": [
+        901
+      ],
+      "rook": [
+        1046,
+        1260
+      ],
+      "king": [
+        1166
+      ],
+      "slide": [
+        544,
+        1021,
+        1142,
+        1191,
+        1230
+      ],
+      "light": [
+        954,
+        1120
+      ],
+      "signature": [
+        1275,
+        1285,
+        1296
+      ]
+    },
+    "closures": [
+      "a8",
+      "b8",
+      "b7",
+      "b6",
+      "a6"
+    ],
+    "beds": [
+      [
+        0,
+        56,
+        38
+      ],
+      [
+        151,
+        245,
+        38
+      ],
+      [
+        214,
+        319,
+        45
+      ],
+      [
+        285,
+        406,
+        39
+      ],
+      [
+        540,
+        645,
+        50
+      ],
+      [
+        615,
+        714,
+        45
+      ],
+      [
+        669,
+        778,
+        46
+      ],
+      [
+        900,
+        997,
+        39
+      ],
+      [
+        963,
+        1080,
+        38
+      ],
+      [
+        1046,
+        1142,
+        45
+      ],
+      [
+        1109,
+        1227,
+        51
+      ],
+      [
+        1300,
+        1408,
+        38
+      ]
+    ]
+  },
+  "states": {
+    "start": {
+      "fen": "8/k1P5/2K5/8/8/8/8/8 w - - 0 1",
+      "pieces": {
+        "a7": "k",
+        "c7": "P",
+        "c6": "K"
+      },
+      "attacks": {
+        "a7": [
+          "a6",
+          "b6",
+          "b7",
+          "a8",
+          "b8"
+        ],
+        "c7": [
+          "b8",
+          "d8"
+        ],
+        "c6": [
+          "b5",
+          "c5",
+          "d5",
+          "b6",
+          "d6",
+          "b7",
+          "c7",
+          "d7"
+        ]
+      },
+      "check": false,
+      "turn": "w",
+      "legal": [
+        "c6b5",
+        "c6c5",
+        "c6d5",
+        "c6d6",
+        "c6d7",
+        "c7c8b",
+        "c7c8n",
+        "c7c8q",
+        "c7c8r"
+      ],
+      "result": "live"
+    },
+    "queen:1": {
+      "fen": "2Q5/k7/2K5/8/8/8/8/8 b - - 0 1",
+      "pieces": {
+        "c8": "Q",
+        "a7": "k",
+        "c6": "K"
+      },
+      "attacks": {
+        "c8": [
+          "h3",
+          "g4",
+          "f5",
+          "a6",
+          "c6",
+          "e6",
+          "b7",
+          "c7",
+          "d7",
+          "a8",
+          "b8",
+          "d8",
+          "e8",
+          "f8",
+          "g8",
+          "h8"
+        ],
+        "a7": [
+          "a6",
+          "b6",
+          "b7",
+          "a8",
+          "b8"
+        ],
+        "c6": [
+          "b5",
+          "c5",
+          "d5",
+          "b6",
+          "d6",
+          "b7",
+          "c7",
+          "d7"
+        ]
+      },
+      "check": false,
+      "turn": "b",
+      "legal": [],
+      "result": "stalemate",
+      "san": "c8=Q",
+      "uci": "c7c8q"
+    },
+    "rook:1": {
+      "fen": "2R5/k7/2K5/8/8/8/8/8 b - - 0 1",
+      "pieces": {
+        "c8": "R",
+        "a7": "k",
+        "c6": "K"
+      },
+      "attacks": {
+        "c8": [
+          "c6",
+          "c7",
+          "a8",
+          "b8",
+          "d8",
+          "e8",
+          "f8",
+          "g8",
+          "h8"
+        ],
+        "a7": [
+          "a6",
+          "b6",
+          "b7",
+          "a8",
+          "b8"
+        ],
+        "c6": [
+          "b5",
+          "c5",
+          "d5",
+          "b6",
+          "d6",
+          "b7",
+          "c7",
+          "d7"
+        ]
+      },
+      "check": false,
+      "turn": "b",
+      "legal": [
+        "a7a6"
+      ],
+      "result": "live",
+      "san": "c8=R",
+      "uci": "c7c8r"
+    },
+    "rook:2": {
+      "fen": "2R5/8/k1K5/8/8/8/8/8 w - - 1 2",
+      "pieces": {
+        "c8": "R",
+        "a6": "k",
+        "c6": "K"
+      },
+      "attacks": {
+        "c8": [
+          "c6",
+          "c7",
+          "a8",
+          "b8",
+          "d8",
+          "e8",
+          "f8",
+          "g8",
+          "h8"
+        ],
+        "a6": [
+          "a5",
+          "b5",
+          "b6",
+          "a7",
+          "b7"
+        ],
+        "c6": [
+          "b5",
+          "c5",
+          "d5",
+          "b6",
+          "d6",
+          "b7",
+          "c7",
+          "d7"
+        ]
+      },
+      "check": false,
+      "turn": "w",
+      "legal": [
+        "c6c5",
+        "c6c7",
+        "c6d5",
+        "c6d6",
+        "c6d7",
+        "c8a8",
+        "c8b8",
+        "c8c7",
+        "c8d8",
+        "c8e8",
+        "c8f8",
+        "c8g8",
+        "c8h8"
+      ],
+      "result": "live",
+      "san": "Ka6",
+      "uci": "a7a6"
+    },
+    "rook:3": {
+      "fen": "R7/8/k1K5/8/8/8/8/8 b - - 2 2",
+      "pieces": {
+        "a8": "R",
+        "a6": "k",
+        "c6": "K"
+      },
+      "attacks": {
+        "a8": [
+          "a6",
+          "a7",
+          "b8",
+          "c8",
+          "d8",
+          "e8",
+          "f8",
+          "g8",
+          "h8"
+        ],
+        "a6": [
+          "a5",
+          "b5",
+          "b6",
+          "a7",
+          "b7"
+        ],
+        "c6": [
+          "b5",
+          "c5",
+          "d5",
+          "b6",
+          "d6",
+          "b7",
+          "c7",
+          "d7"
+        ]
+      },
+      "check": true,
+      "turn": "b",
+      "legal": [],
+      "result": "mate",
+      "san": "Ra8#",
+      "uci": "c8a8"
+    },
+    "bishop:1": {
+      "fen": "2B5/k7/2K5/8/8/8/8/8 b - - 0 1",
+      "pieces": {
+        "c8": "B",
+        "a7": "k",
+        "c6": "K"
+      },
+      "attacks": {
+        "c8": [
+          "h3",
+          "g4",
+          "f5",
+          "a6",
+          "e6",
+          "b7",
+          "d7"
+        ],
+        "a7": [
+          "a6",
+          "b6",
+          "b7",
+          "a8",
+          "b8"
+        ],
+        "c6": [
+          "b5",
+          "c5",
+          "d5",
+          "b6",
+          "d6",
+          "b7",
+          "c7",
+          "d7"
+        ]
+      },
+      "check": false,
+      "turn": "b",
+      "legal": [
+        "a7a8",
+        "a7b8"
+      ],
+      "result": "material",
+      "san": "c8=B",
+      "uci": "c7c8b"
+    },
+    "knight:1": {
+      "fen": "2N5/k7/2K5/8/8/8/8/8 b - - 0 1",
+      "pieces": {
+        "c8": "N",
+        "a7": "k",
+        "c6": "K"
+      },
+      "attacks": {
+        "c8": [
+          "b6",
+          "d6",
+          "a7",
+          "e7"
+        ],
+        "a7": [
+          "a6",
+          "b6",
+          "b7",
+          "a8",
+          "b8"
+        ],
+        "c6": [
+          "b5",
+          "c5",
+          "d5",
+          "b6",
+          "d6",
+          "b7",
+          "c7",
+          "d7"
+        ]
+      },
+      "check": true,
+      "turn": "b",
+      "legal": [
+        "a7a6",
+        "a7a8",
+        "a7b8"
+      ],
+      "result": "material",
+      "san": "c8=N+",
+      "uci": "c7c8n"
+    }
+  },
+  "captions": [
+    {
+      "start": 2,
+      "end": 27,
+      "text": "Go on.",
+      "lines": [
+        "Go on."
+      ],
+      "width": 169.015625,
+      "size": 58
+    },
+    {
+      "start": 31,
+      "end": 63,
+      "text": "Take the queen.",
+      "lines": [
+        "Take the queen."
+      ],
+      "width": 405.8125,
+      "size": 58
+    },
+    {
+      "start": 76,
+      "end": 114,
+      "text": "You just threw away a win.",
+      "lines": [
+        "You just threw away a win."
+      ],
+      "width": 682.1875,
+      "size": 58
+    },
+    {
+      "start": 155,
+      "end": 181,
+      "text": "One pawn.",
+      "lines": [
+        "One pawn."
+      ],
+      "width": 279.296875,
+      "size": 58
+    },
+    {
+      "start": 191,
+      "end": 217,
+      "text": "One step.",
+      "lines": [
+        "One step."
+      ],
+      "width": 248.65625,
+      "size": 58
+    },
+    {
+      "start": 226,
+      "end": 275,
+      "text": "And a king with nowhere to hide.",
+      "lines": [
+        "And a king with",
+        "nowhere to hide."
+      ],
+      "width": 435.53125,
+      "size": 58
+    },
+    {
+      "start": 302,
+      "end": 334,
+      "text": "White to move.",
+      "lines": [
+        "White to move."
+      ],
+      "width": 398.578125,
+      "size": 58
+    },
+    {
+      "start": 350,
+      "end": 392,
+      "text": "What would you promote to?",
+      "lines": [
+        "What would",
+        "you promote to?"
+      ],
+      "width": 424.140625,
+      "size": 58
+    },
+    {
+      "start": 545,
+      "end": 571,
+      "text": "The queen?",
+      "lines": [
+        "The queen?"
+      ],
+      "width": 297.65625,
+      "size": 58
+    },
+    {
+      "start": 590,
+      "end": 617,
+      "text": "Fair enough.",
+      "lines": [
+        "Fair enough."
+      ],
+      "width": 314.453125,
+      "size": 58
+    },
+    {
+      "start": 638,
+      "end": 671,
+      "text": "But look at his king.",
+      "lines": [
+        "But look at his king."
+      ],
+      "width": 506.8125,
+      "size": 58
+    },
+    {
+      "start": 704,
+      "end": 733,
+      "text": "He can’t move.",
+      "lines": [
+        "He can’t move."
+      ],
+      "width": 382.0,
+      "size": 58
+    },
+    {
+      "start": 778,
+      "end": 812,
+      "text": "And he’s not in check.",
+      "lines": [
+        "And he’s not in check."
+      ],
+      "width": 560.78125,
+      "size": 58
+    },
+    {
+      "start": 835,
+      "end": 863,
+      "text": "Stalemate.",
+      "lines": [
+        "Stalemate."
+      ],
+      "width": 270.625,
+      "size": 58
+    },
+    {
+      "start": 873,
+      "end": 894,
+      "text": "A draw.",
+      "lines": [
+        "A draw."
+      ],
+      "width": 194.875,
+      "size": 58
+    },
+    {
+      "start": 914,
+      "end": 956,
+      "text": "So give him one way out.",
+      "lines": [
+        "So give him one way out."
+      ],
+      "width": 638.71875,
+      "size": 58
+    },
+    {
+      "start": 993,
+      "end": 1022,
+      "text": "Choose the rook.",
+      "lines": [
+        "Choose the rook."
+      ],
+      "width": 439.875,
+      "size": 58
+    },
+    {
+      "start": 1057,
+      "end": 1113,
+      "text": "Now he has exactly one move.",
+      "lines": [
+        "Now he has",
+        "exactly one move."
+      ],
+      "width": 463.96875,
+      "size": 58
+    },
+    {
+      "start": 1135,
+      "end": 1170,
+      "text": "King to a6.",
+      "lines": [
+        "King to a6."
+      ],
+      "width": 277.5625,
+      "size": 58
+    },
+    {
+      "start": 1176,
+      "end": 1197,
+      "text": "And now…",
+      "lines": [
+        "And now…"
+      ],
+      "width": 275.546875,
+      "size": 58
+    },
+    {
+      "start": 1210,
+      "end": 1239,
+      "text": "Rook to a8.",
+      "lines": [
+        "Rook to a8."
+      ],
+      "width": 292.734375,
+      "size": 58
+    },
+    {
+      "start": 1263,
+      "end": 1290,
+      "text": "Checkmate.",
+      "lines": [
+        "Checkmate."
+      ],
+      "width": 304.703125,
+      "size": 58
+    },
+    {
+      "start": 1321,
+      "end": 1355,
+      "text": "The queen took away",
+      "lines": [
+        "The queen took away"
+      ],
+      "width": 554.078125,
+      "size": 58
+    },
+    {
+      "start": 1361,
+      "end": 1400,
+      "text": "one square too many.",
+      "lines": [
+        "one square too many."
+      ],
+      "width": 551.8125,
+      "size": 58
+    }
+  ],
+  "assets": {
+    "fonts": [
+      "lato",
+      "cinzel",
+      "barlowcondensed"
+    ],
+    "logo": "public/logo.png",
+    "icons": [
+      "whitep",
+      "whitek",
+      "blackk",
+      "whiteq",
+      "whiter",
+      "whiteb",
+      "whiten"
+    ],
+    "camera": [
+      "macro",
+      "suspend",
+      "reverse",
+      "pawn",
+      "king",
+      "rise",
+      "queen",
+      "hero",
+      "track",
+      "loop"
+    ],
+    "transition": "cut on movement, reverse, loop",
+    "poster": [
+      "queen",
+      "hero"
+    ]
+  },
+  "theme": {
+    "obsidian": "#08090D",
+    "charcoal": "#17191F",
+    "red": "#C82032",
+    "darkRed": "#710F1C",
+    "ivory": "#F4EBDD",
+    "gold": "#C8A263",
+    "silver": "#9DA8B7",
+    "fonts": {
+      "title": "cinzel",
+      "display": "barlowcondensed",
+      "caption": "lato"
+    },
+    "caption": {
+      "size": 58,
+      "width": 710,
+      "top": 1418,
+      "line": 68
+    },
+    "safe": [
+      90,
+      160,
+      180,
+      350
+    ],
+    "board": {
+      "center": [
+        540,
+        960
+      ],
+      "size": 864,
+      "dark": "#503633",
+      "light": "#caa87e",
+      "outline": 4
+    },
+    "logo": [
+      90,
+      164,
+      70
+    ],
+    "shadow": "0 4px 12px #08090dba",
+    "spacing": 16,
+    "ease": "smoothstep",
+    "motif": [
+      50,
+      57,
+      63
+    ]
+  }
+}

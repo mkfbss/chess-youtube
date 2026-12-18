@@ -1,0 +1,164 @@
+{
+  "provider": "kokoro",
+  "model": "kokoro-en-v0_19",
+  "speaker": 4,
+  "performance": "Measured, conspiratorial. Small changes of pace. Direction notes are for human readers.",
+  "dictionary": {
+    "c8=Q": "promote to a queen on C eight",
+    "c8=R": "promote to a rook on C eight",
+    "c8": "C eight",
+    "a6": "A six",
+    "a8": "A eight",
+    "Ra8": "rook to A eight",
+    "Nf7": "knight to F seven",
+    "Kg8": "king to G eight",
+    "O-O": "castles kingside",
+    "O-O-O": "castles queenside"
+  },
+  "lines": [
+    [
+      2,
+      0.91,
+      "Go on.",
+      "Invite"
+    ],
+    [
+      31,
+      0.95,
+      "Take the queen.",
+      "Warm"
+    ],
+    [
+      76,
+      0.97,
+      "You just threw away a win.",
+      "Dry disbelief"
+    ],
+    [
+      155,
+      0.94,
+      "One pawn.",
+      "Close"
+    ],
+    [
+      191,
+      0.95,
+      "One step.",
+      "Anticipation"
+    ],
+    [
+      226,
+      1.02,
+      "And a king with nowhere to hide.",
+      "Build"
+    ],
+    [
+      302,
+      1,
+      "White to move.",
+      "Clear"
+    ],
+    [
+      350,
+      0.96,
+      "What would you promote to?",
+      "Curious"
+    ],
+    [
+      545,
+      0.92,
+      "The queen?",
+      "Amused"
+    ],
+    [
+      590,
+      0.94,
+      "Fair enough.",
+      "Affirm"
+    ],
+    [
+      638,
+      0.97,
+      "But look at his king.",
+      "Slow down"
+    ],
+    [
+      704,
+      0.93,
+      "He can’t move.",
+      "Concern"
+    ],
+    [
+      778,
+      0.98,
+      "And he’s not in check.",
+      "Realisation"
+    ],
+    [
+      835,
+      0.89,
+      "Stalemate.",
+      "Let it land"
+    ],
+    [
+      873,
+      1,
+      "A draw.",
+      "Quiet"
+    ],
+    [
+      914,
+      0.94,
+      "So give him one way out.",
+      "Hope"
+    ],
+    [
+      993,
+      0.93,
+      "Choose the rook.",
+      "Assured"
+    ],
+    [
+      1057,
+      0.98,
+      "Now he has exactly one move.",
+      "Build"
+    ],
+    [
+      1135,
+      1.01,
+      "King to a6.",
+      "Clear"
+    ],
+    [
+      1176,
+      0.89,
+      "And now…",
+      "Wait"
+    ],
+    [
+      1210,
+      0.98,
+      "Rook to a8.",
+      "Resolve"
+    ],
+    [
+      1263,
+      0.91,
+      "Checkmate.",
+      "Low"
+    ],
+    [
+      1321,
+      1.01,
+      "The queen took away",
+      "Reflect"
+    ],
+    [
+      1361,
+      0.95,
+      "one square too many.",
+      "Understate"
+    ]
+  ]
+}

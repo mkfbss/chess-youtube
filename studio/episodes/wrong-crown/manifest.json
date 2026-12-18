@@ -1,0 +1,34 @@
+{
+  "fonts": [
+    "lato",
+    "cinzel",
+    "barlowcondensed"
+  ],
+  "logo": "public/logo.png",
+  "icons": [
+    "whitep",
+    "whitek",
+    "blackk",
+    "whiteq",
+    "whiter",
+    "whiteb",
+    "whiten"
+  ],
+  "camera": [
+    "macro",
+    "suspend",
+    "reverse",
+    "pawn",
+    "king",
+    "rise",
+    "queen",
+    "hero",
+    "track",
+    "loop"
+  ],
+  "transition": "cut on movement, reverse, loop",
+  "poster": [
+    "queen",
+    "hero"
+  ]
+}
