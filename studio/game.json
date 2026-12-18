@@ -1,0 +1,1 @@
+{"pieces":{"e8":"r","h8":"k","g7":"p","h7":"p","g5":"N","c4":"Q","f1":"R","g1":"K"},"moves":[{"from":"g5","to":"f7","san":"Nf7+"},{"from":"h8","to":"g8","san":"Kg8"},{"from":"f7","to":"h6","san":"Nh6+"},{"from":"g8","to":"h8","san":"Kh8"},{"from":"c4","to":"g8","san":"Qg8+"},{"from":"e8","to":"g8","san":"Rxg8"},{"from":"h6","to":"f7","san":"Nf7#"}]}

@@ -1,0 +1,16 @@
+0|.96|In four moves, this king is going to suffocate.
+3.7|.97|And the piece that seals his fate?
+6.5|.90|His own rook.
+8.4|1.03|Watch the knight. First, a check on F seven.
+12|1.04|The king steps out. Now, here's the clever part.
+15.7|.98|The knight jumps again. Check.
+18.1|1.04|But look behind him. The queen's giving check, too.
+21.8|1.04|The rook covers F eight. So the king has to go right back into the corner.
+27|.96|You've got two moves. How do you get that rook to betray its king?
+35.5|.91|Give him your queen.
+38|.96|Check. The knight protects her. The king can't touch her.
+42.1|.95|So the rook takes.
+44|.94|And just like that, the last door shuts.
+47.3|.99|Back to F seven.
+49.3|.88|Smothered mate.
+51.5|.95|Every move has a motive.
